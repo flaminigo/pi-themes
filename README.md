@@ -4,10 +4,8 @@ A collection of terminal color themes for [Pi](https://pi.dev/). The first theme
 
 ## Install
 
-After the npm package is published:
-
 ```sh
-pi install npm:pi-themes-flaminigo
+pi install npm:pi-tui-themes
 ```
 
 Or install directly from GitHub:
