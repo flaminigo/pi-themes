@@ -1,0 +1,10 @@
+{
+  "name": "pi-themes-flaminigo",
+  "version": "0.1.0",
+  "description": "Terminal color themes for Pi, starting with Ink & Copper",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/flaminigo/pi-themes.git" },
+  "keywords": ["pi-package", "pi", "theme"],
+  "files": ["themes/"],
+  "pi": { "themes": ["./themes/*.json"] }
+}
