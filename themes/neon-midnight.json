@@ -1,0 +1,34 @@
+{
+  "$schema": "https://pi.dev/schemas/theme.schema.json",
+  "name": "neon-midnight",
+  "appearance": "dark",
+  "vars": {
+    "night": "#1a1b26", "panel": "#222435", "raised": "#282c40",
+    "prompt": "#30394f", "selection": "#303c57", "message": "#292d45",
+    "ink": "#e1e7fc", "muted": "#bac4df", "quiet": "#a0acca", "edge": "#7987af",
+    "blue": "#7aa2f7", "cyan": "#7dcfff", "teal": "#73daca",
+    "violet": "#bb9af7", "green": "#9ece6a", "rose": "#f7768e", "amber": "#e0af68"
+  },
+  "colors": {
+    "accent": "blue", "border": "edge", "borderAccent": "blue", "borderMuted": "edge",
+    "success": "green", "error": "rose", "warning": "amber",
+    "muted": "muted", "dim": "quiet", "text": "ink", "thinkingText": "quiet",
+    "selectedBg": "selection", "scrollbarTrack": "prompt", "scrollbarThumb": "edge",
+    "searchMatchBg": "#514269", "searchMatchText": "ink",
+    "userMessageBg": "message", "userMessageText": "ink",
+    "customMessageBg": "panel", "customMessageText": "muted", "customMessageLabel": "blue",
+    "toolPendingBg": "raised", "toolSuccessBg": "panel", "toolErrorBg": "#3c293c",
+    "toolTitle": "ink", "toolOutput": "muted",
+    "mdHeading": "violet", "mdLink": "cyan", "mdLinkUrl": "quiet", "mdCode": "teal",
+    "mdCodeBlock": "ink", "mdCodeBlockBorder": "edge", "mdQuote": "muted",
+    "mdQuoteBorder": "edge", "mdHr": "edge", "mdListBullet": "blue",
+    "toolDiffAdded": "green", "toolDiffRemoved": "rose", "toolDiffContext": "muted",
+    "syntaxComment": "quiet", "syntaxKeyword": "violet", "syntaxFunction": "teal",
+    "syntaxVariable": "ink", "syntaxString": "green", "syntaxNumber": "amber",
+    "syntaxType": "blue", "syntaxOperator": "cyan", "syntaxPunctuation": "muted",
+    "thinkingOff": "edge", "thinkingMinimal": "quiet", "thinkingLow": "muted",
+    "thinkingMedium": "blue", "thinkingHigh": "cyan", "thinkingXhigh": "violet",
+    "thinkingMax": "rose", "bashMode": "teal"
+  },
+  "export": { "pageBg": "night", "cardBg": "panel", "infoBg": "selection" }
+}

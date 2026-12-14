@@ -1,7 +1,7 @@
 {
   "name": "pi-tui-themes",
-  "version": "0.1.0",
-  "description": "Terminal color themes for Pi, starting with Ink & Copper",
+  "version": "0.2.0",
+  "description": "Five light and dark terminal color themes for Pi",
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/flaminigo/pi-themes.git" },
   "keywords": ["pi-package", "pi", "theme"],
