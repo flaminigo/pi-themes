@@ -8,9 +8,17 @@ A collection of terminal color themes for [Pi](https://pi.dev/). These palettes 
 | `moon-lavender` | Dark | Catppuccin-inspired navy, lavender focus, and soft pastel syntax. |
 | `neon-midnight` | Dark | Tokyo Night-inspired blue-black panels with bright blue, teal, and violet. |
 | `amber-moss` | Dark | Gruvbox-inspired warm charcoal, gold, olive, and moss-gray. |
+| [`tide-coral`](previews/tide-coral.png) | Dark | Deep-sea teal with coral accents, seafoam strings, and sandy gold. |
+| [`pine-frost`](previews/pine-frost.png) | Dark | Evergreen shadows with icy blue focus, lichen headings, and heather keywords. |
+| [`plum-sakura`](previews/plum-sakura.png) | Dark | Plum dusk with cherry-blossom pink, wisteria, and matcha green. |
+| [`onyx-citron`](previews/onyx-citron.png) | Dark | Near-black and neutral gray with one bright citron accent and soft pastel syntax. |
 | `paper-blue` | Light | GitHub-inspired white, crisp dark text, blue accents, and soft gray panels. |
+| [`linen-sage`](previews/linen-sage.png) | Light | Warm linen with sage green, terracotta, and deep teal ink. |
+| [`petal-wine`](previews/petal-wine.png) | Light | Blush paper with wine red, violet, and deep teal ink. |
 
 For best contrast, use a terminal background that matches the theme’s light or dark appearance.
+
+Linked theme IDs open a preview, drawn on the theme’s own `pageBg` color.
 
 ## Install
 
